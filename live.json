@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T18:05:04.759791+00:00",
+  "updated_at": "2026-12-14T18:16:37.683056+00:00",
   "source": "selenium_firefox_human_pipeline_unito",
   "standings_source": "base_piattaforma + punti_live",
   "pages_extracted": [
@@ -214,7 +214,7 @@
       "home": "Atletico mica tanto",
       "away": "Internacional Te Porto A Negre",
       "home_score": 65.0,
-      "away_score": 54.0,
+      "away_score": 54.5,
       "match_minute": null,
       "home_coach": "Jacopo",
       "home_formation": "",
@@ -325,8 +325,8 @@
         {
           "nome": "Bellanova",
           "ruolo": "D",
-          "voto": 6.0,
-          "voto_base": 6.0,
+          "voto": 6.5,
+          "voto_base": 6.5,
           "tipo": "titolare"
         },
         {
@@ -928,7 +928,7 @@
       "goals_against": 25,
       "points": 15,
       "goal_difference": -10,
-      "last_score": 54.0,
+      "last_score": 54.5,
       "position": 6,
       "position_iniziale": 6,
       "position_change": "same",
