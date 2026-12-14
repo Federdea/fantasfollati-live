@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T21:01:26.935302+00:00",
+  "updated_at": "2026-12-14T21:16:26.257668+00:00",
   "source": "selenium_firefox_human_pipeline_unito",
   "standings_source": "base_piattaforma + punti_live",
   "pages_extracted": [
@@ -393,7 +393,7 @@
       "home": "La Blanquirroja",
       "away": "ATHLETICO TOLFA",
       "home_score": 59.5,
-      "away_score": 75.0,
+      "away_score": 76.5,
       "match_minute": null,
       "home_coach": "jdiegoba25",
       "home_formation": "",
@@ -515,8 +515,8 @@
         {
           "nome": "Bremer",
           "ruolo": "D",
-          "voto": 6.0,
-          "voto_base": 6.0,
+          "voto": 6.5,
+          "voto_base": 6.5,
           "tipo": "titolare"
         },
         {
@@ -788,7 +788,7 @@
       "goals_against": 17,
       "points": 24,
       "goal_difference": 12,
-      "last_score": 75.0,
+      "last_score": 76.5,
       "position": 1,
       "position_iniziale": 1,
       "position_change": "same",
