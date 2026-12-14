@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T17:37:41.246513+00:00",
+  "updated_at": "2026-12-14T18:01:28.347891+00:00",
   "source": "selenium_firefox_human_pipeline_unito",
   "standings_source": "base_piattaforma + punti_live",
   "pages_extracted": [
@@ -17,7 +17,7 @@
       "status_label": "In corso",
       "home": "PRO SECCO",
       "away": "Athletic Bobbao",
-      "home_score": 59.0,
+      "home_score": 58.5,
       "away_score": 69.0,
       "match_minute": null,
       "home_coach": "ALESSIOCAP08",
@@ -81,7 +81,7 @@
         {
           "nome": "Osmajic",
           "ruolo": "A",
-          "voto": 6.0,
+          "voto": 5.5,
           "tipo": "titolare"
         },
         {
@@ -191,7 +191,7 @@
       "status_label": "In corso",
       "home": "Atletico mica tanto",
       "away": "Internacional Te Porto A Negre",
-      "home_score": 64.5,
+      "home_score": 65.0,
       "away_score": 54.0,
       "match_minute": null,
       "home_coach": "Jacopo",
@@ -238,7 +238,7 @@
         {
           "nome": "Zalewski",
           "ruolo": "C",
-          "voto": 6.0,
+          "voto": 6.5,
           "tipo": "sostituto_sv",
           "sostituisce": "Mora"
         },
@@ -359,7 +359,7 @@
           "titolare_sv": "Mora",
           "sostituto": "Zalewski",
           "ruolo": "C",
-          "voto_sostituto": 6.0
+          "voto_sostituto": 6.5
         }
       ],
       "away_substitutions": [
@@ -561,7 +561,7 @@
       "home": "Pescaramanziacalcio",
       "away": "Purple Train",
       "home_score": 81.0,
-      "away_score": 60.0,
+      "away_score": 59.5,
       "match_minute": null,
       "home_coach": "Alessio",
       "home_formation": "",
@@ -708,7 +708,7 @@
         {
           "nome": "De Ketelaere",
           "ruolo": "A",
-          "voto": 6.0,
+          "voto": 5.5,
           "tipo": "titolare"
         }
       ],
@@ -808,7 +808,7 @@
       "goals_against": 21,
       "points": 16,
       "goal_difference": 3,
-      "last_score": 60.0,
+      "last_score": 59.5,
       "position": 4,
       "position_iniziale": 3,
       "position_change": "down",
@@ -824,7 +824,7 @@
       "goals_against": 15,
       "points": 16,
       "goal_difference": 1,
-      "last_score": 59.0,
+      "last_score": 58.5,
       "position": 5,
       "position_iniziale": 5,
       "position_change": "same",
@@ -872,7 +872,7 @@
       "goals_against": 24,
       "points": 8,
       "goal_difference": -9,
-      "last_score": 64.5,
+      "last_score": 65.0,
       "position": 8,
       "position_iniziale": 8,
       "position_change": "same",
