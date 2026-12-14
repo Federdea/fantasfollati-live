@@ -1,0 +1,883 @@
+{
+  "updated_at": "2026-12-14T17:37:41.246513+00:00",
+  "source": "selenium_firefox_human_pipeline_unito",
+  "standings_source": "base_piattaforma + punti_live",
+  "pages_extracted": [
+    "i=0",
+    "i=1",
+    "i=2",
+    "i=3"
+  ],
+  "pages_partial": [],
+  "matches": [
+    {
+      "round": 12,
+      "serie_a_round": 15,
+      "status": "live",
+      "status_label": "In corso",
+      "home": "PRO SECCO",
+      "away": "Athletic Bobbao",
+      "home_score": 59.0,
+      "away_score": 69.0,
+      "match_minute": null,
+      "home_coach": "ALESSIOCAP08",
+      "home_formation": "",
+      "away_coach": "Federico De Angelis",
+      "away_formation": "",
+      "home_goals_converted": 0,
+      "away_goals_converted": 1,
+      "home_goals": 0,
+      "away_goals": 1,
+      "home_players": [
+        {
+          "nome": "Maignan",
+          "ruolo": "P",
+          "voto": 5.0,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Kristensen T.",
+          "ruolo": "D",
+          "voto": 6.0,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Akanji",
+          "ruolo": "D",
+          "voto": 5.5,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Couto",
+          "ruolo": "D",
+          "voto": 6.0,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "McTominay",
+          "ruolo": "C",
+          "voto": 10.0,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Cristante",
+          "ruolo": "C",
+          "voto": 8.0,
+          "tipo": "sostituto_sv",
+          "sostituisce": "Alajbegovic"
+        },
+        {
+          "nome": "Njie",
+          "ruolo": "C",
+          "voto": 5.5,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Rowe",
+          "ruolo": "C",
+          "voto": 0,
+          "tipo": "sv_senza_sostituto"
+        },
+        {
+          "nome": "Osmajic",
+          "ruolo": "A",
+          "voto": 6.0,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Woltemade",
+          "ruolo": "A",
+          "voto": 0,
+          "tipo": "sv_senza_sostituto"
+        },
+        {
+          "nome": "Douvikas",
+          "ruolo": "A",
+          "voto": 7.0,
+          "tipo": "titolare"
+        }
+      ],
+      "away_players": [
+        {
+          "nome": "Skorupski",
+          "ruolo": "P",
+          "voto": 4.0,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Pavlovic",
+          "ruolo": "D",
+          "voto": 6.0,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Comuzzo",
+          "ruolo": "D",
+          "voto": 4.5,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Kamara H.",
+          "ruolo": "D",
+          "voto": 6.0,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Oyono A.",
+          "ruolo": "D",
+          "voto": 6.5,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Cissè A.",
+          "ruolo": "C",
+          "voto": 6.0,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Konè M.",
+          "ruolo": "C",
+          "voto": 5.0,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Pulisic",
+          "ruolo": "C",
+          "voto": 10.0,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Dybala",
+          "ruolo": "A",
+          "voto": 5.5,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Romero D.",
+          "ruolo": "A",
+          "voto": 5.5,
+          "tipo": "sostituto_sv",
+          "sostituisce": "Robinson J."
+        },
+        {
+          "nome": "Malen",
+          "ruolo": "A",
+          "voto": 10.0,
+          "tipo": "titolare"
+        }
+      ],
+      "home_substitutions": [
+        {
+          "titolare_sv": "Alajbegovic",
+          "sostituto": "Cristante",
+          "ruolo": "C",
+          "voto_sostituto": 8.0
+        }
+      ],
+      "away_substitutions": [
+        {
+          "titolare_sv": "Robinson J.",
+          "sostituto": "Romero D.",
+          "ruolo": "A",
+          "voto_sostituto": 5.5
+        }
+      ],
+      "param": "i=0"
+    },
+    {
+      "round": 12,
+      "serie_a_round": 15,
+      "status": "live",
+      "status_label": "In corso",
+      "home": "Atletico mica tanto",
+      "away": "Internacional Te Porto A Negre",
+      "home_score": 64.5,
+      "away_score": 54.0,
+      "match_minute": null,
+      "home_coach": "Jacopo",
+      "home_formation": "",
+      "away_coach": "ComproBare",
+      "away_formation": "",
+      "home_goals_converted": 0,
+      "away_goals_converted": 0,
+      "home_goals": 0,
+      "away_goals": 0,
+      "home_players": [
+        {
+          "nome": "Caprile",
+          "ruolo": "P",
+          "voto": 7.0,
+          "tipo": "sostituto_sv",
+          "sostituisce": "Vicario"
+        },
+        {
+          "nome": "Theate",
+          "ruolo": "D",
+          "voto": 5.0,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Scalvini",
+          "ruolo": "D",
+          "voto": 6.0,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Floriani Mussolini",
+          "ruolo": "D",
+          "voto": 6.0,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Ismajli",
+          "ruolo": "D",
+          "voto": 5.0,
+          "tipo": "sostituto_sv",
+          "sostituisce": "Bisseck"
+        },
+        {
+          "nome": "Zalewski",
+          "ruolo": "C",
+          "voto": 6.0,
+          "tipo": "sostituto_sv",
+          "sostituisce": "Mora"
+        },
+        {
+          "nome": "Mandragora",
+          "ruolo": "C",
+          "voto": 10.5,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Isaksen",
+          "ruolo": "C",
+          "voto": 8.0,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Baturina",
+          "ruolo": "C",
+          "voto": 5.0,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Beto",
+          "ruolo": "A",
+          "voto": 0,
+          "tipo": "sv_senza_sostituto"
+        },
+        {
+          "nome": "Lang",
+          "ruolo": "A",
+          "voto": 6.0,
+          "tipo": "titolare"
+        }
+      ],
+      "away_players": [
+        {
+          "nome": "Butez",
+          "ruolo": "P",
+          "voto": 5.0,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Balerdi",
+          "ruolo": "D",
+          "voto": 5.0,
+          "tipo": "sostituto_sv",
+          "sostituisce": "Kalulu"
+        },
+        {
+          "nome": "Bellanova",
+          "ruolo": "D",
+          "voto": 6.0,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Hermoso",
+          "ruolo": "D",
+          "voto": 5.0,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Ederson D.S.",
+          "ruolo": "C",
+          "voto": 0,
+          "tipo": "sv_senza_sostituto"
+        },
+        {
+          "nome": "De Bruyne",
+          "ruolo": "C",
+          "voto": 7.5,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Mastantuono",
+          "ruolo": "C",
+          "voto": 1.5,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Ekkelenkamp",
+          "ruolo": "C",
+          "voto": 6.5,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Diao",
+          "ruolo": "A",
+          "voto": 6.0,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Hojlund",
+          "ruolo": "A",
+          "voto": 5.5,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Krstovic",
+          "ruolo": "A",
+          "voto": 6.0,
+          "tipo": "titolare"
+        }
+      ],
+      "home_substitutions": [
+        {
+          "titolare_sv": "Vicario",
+          "sostituto": "Caprile",
+          "ruolo": "P",
+          "voto_sostituto": 7.0
+        },
+        {
+          "titolare_sv": "Bisseck",
+          "sostituto": "Ismajli",
+          "ruolo": "D",
+          "voto_sostituto": 5.0
+        },
+        {
+          "titolare_sv": "Mora",
+          "sostituto": "Zalewski",
+          "ruolo": "C",
+          "voto_sostituto": 6.0
+        }
+      ],
+      "away_substitutions": [
+        {
+          "titolare_sv": "Kalulu",
+          "sostituto": "Balerdi",
+          "ruolo": "D",
+          "voto_sostituto": 5.0
+        }
+      ],
+      "param": "i=1"
+    },
+    {
+      "round": 12,
+      "serie_a_round": 15,
+      "status": "live",
+      "status_label": "In corso",
+      "home": "La Blanquirroja",
+      "away": "ATHLETICO TOLFA",
+      "home_score": 58.5,
+      "away_score": 79.0,
+      "match_minute": null,
+      "home_coach": "jdiegoba25",
+      "home_formation": "",
+      "away_coach": "francesco",
+      "away_formation": "",
+      "home_goals_converted": 0,
+      "away_goals_converted": 3,
+      "home_goals": 0,
+      "away_goals": 3,
+      "home_players": [
+        {
+          "nome": "Svilar",
+          "ruolo": "P",
+          "voto": 3.0,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Tavares N.",
+          "ruolo": "D",
+          "voto": 6.5,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Spence",
+          "ruolo": "D",
+          "voto": 5.0,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Miranda J.",
+          "ruolo": "D",
+          "voto": 7.5,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Lulli",
+          "ruolo": "D",
+          "voto": 5.5,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Moreira",
+          "ruolo": "C",
+          "voto": 6.0,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Orsolini",
+          "ruolo": "C",
+          "voto": 6.0,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Frattesi",
+          "ruolo": "C",
+          "voto": 6.5,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Bonny",
+          "ruolo": "A",
+          "voto": 6.0,
+          "tipo": "sostituto_sv",
+          "sostituisce": "Thuram"
+        },
+        {
+          "nome": "Pinamonti",
+          "ruolo": "A",
+          "voto": 0,
+          "tipo": "sv_senza_sostituto"
+        },
+        {
+          "nome": "Esposito Se.",
+          "ruolo": "A",
+          "voto": 6.5,
+          "tipo": "titolare"
+        }
+      ],
+      "away_players": [
+        {
+          "nome": "Milinkovic-Savic V.",
+          "ruolo": "P",
+          "voto": 5.0,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Bracaglia",
+          "ruolo": "D",
+          "voto": 5.5,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Solet",
+          "ruolo": "D",
+          "voto": 4.0,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Ndicka",
+          "ruolo": "D",
+          "voto": 5.0,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "De Winter",
+          "ruolo": "D",
+          "voto": 5.0,
+          "tipo": "sostituto_sv",
+          "sostituisce": "Bremer"
+        },
+        {
+          "nome": "Da Cunha",
+          "ruolo": "C",
+          "voto": 6.0,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Calò",
+          "ruolo": "C",
+          "voto": 7.5,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Barella",
+          "ruolo": "C",
+          "voto": 11.0,
+          "tipo": "sostituto_sv",
+          "sostituisce": "Koopmeiners"
+        },
+        {
+          "nome": "Noslin",
+          "ruolo": "A",
+          "voto": 10.0,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Soulè",
+          "ruolo": "A",
+          "voto": 6.5,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Martinez L.",
+          "ruolo": "A",
+          "voto": 13.5,
+          "tipo": "titolare"
+        }
+      ],
+      "home_substitutions": [
+        {
+          "titolare_sv": "Thuram",
+          "sostituto": "Bonny",
+          "ruolo": "A",
+          "voto_sostituto": 6.0
+        }
+      ],
+      "away_substitutions": [
+        {
+          "titolare_sv": "Bremer",
+          "sostituto": "De Winter",
+          "ruolo": "D",
+          "voto_sostituto": 5.0
+        },
+        {
+          "titolare_sv": "Koopmeiners",
+          "sostituto": "Barella",
+          "ruolo": "C",
+          "voto_sostituto": 11.0
+        }
+      ],
+      "param": "i=2"
+    },
+    {
+      "round": 12,
+      "serie_a_round": 15,
+      "status": "live",
+      "status_label": "In corso",
+      "home": "Pescaramanziacalcio",
+      "away": "Purple Train",
+      "home_score": 81.0,
+      "away_score": 60.0,
+      "match_minute": null,
+      "home_coach": "Alessio",
+      "home_formation": "",
+      "away_coach": "Lorenzo Magi",
+      "away_formation": "",
+      "home_goals_converted": 3,
+      "away_goals_converted": 0,
+      "home_goals": 3,
+      "away_goals": 0,
+      "home_players": [
+        {
+          "nome": "Sportiello",
+          "ruolo": "P",
+          "voto": 7.0,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Chalobah T.",
+          "ruolo": "D",
+          "voto": 6.0,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Olivera",
+          "ruolo": "D",
+          "voto": 5.0,
+          "tipo": "sostituto_sv",
+          "sostituisce": "Spinazzola"
+        },
+        {
+          "nome": "Valle",
+          "ruolo": "D",
+          "voto": 10.0,
+          "tipo": "sostituto_sv",
+          "sostituisce": "Mangas"
+        },
+        {
+          "nome": "Vojvoda",
+          "ruolo": "D",
+          "voto": 7.5,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Zaccagni",
+          "ruolo": "C",
+          "voto": 10.0,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Zaniolo",
+          "ruolo": "C",
+          "voto": 9.0,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Atta",
+          "ruolo": "C",
+          "voto": 6.0,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Laurientè",
+          "ruolo": "A",
+          "voto": 5.5,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Simeone",
+          "ruolo": "A",
+          "voto": 10.0,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Ramos G.",
+          "ruolo": "A",
+          "voto": 5.0,
+          "tipo": "titolare"
+        }
+      ],
+      "away_players": [
+        {
+          "nome": "Martinez Jo.",
+          "ruolo": "P",
+          "voto": 2.5,
+          "tipo": "sostituto_sv",
+          "sostituisce": "Provedel"
+        },
+        {
+          "nome": "Ramon",
+          "ruolo": "D",
+          "voto": 10.5,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Dimarco",
+          "ruolo": "D",
+          "voto": 5.5,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Celik",
+          "ruolo": "D",
+          "voto": 0,
+          "tipo": "sv_senza_sostituto"
+        },
+        {
+          "nome": "Kaiki",
+          "ruolo": "D",
+          "voto": 5.5,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Cambiaghi",
+          "ruolo": "C",
+          "voto": 6.0,
+          "tipo": "sostituto_sv",
+          "sostituisce": "Conceicao"
+        },
+        {
+          "nome": "Paz N.",
+          "ruolo": "C",
+          "voto": 7.5,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Taylor K.",
+          "ruolo": "C",
+          "voto": 5.5,
+          "tipo": "sostituto_sv",
+          "sostituisce": "Goncalves P."
+        },
+        {
+          "nome": "Esposito F.P.",
+          "ruolo": "A",
+          "voto": 5.5,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "Pellegrino M.",
+          "ruolo": "A",
+          "voto": 5.5,
+          "tipo": "titolare"
+        },
+        {
+          "nome": "De Ketelaere",
+          "ruolo": "A",
+          "voto": 6.0,
+          "tipo": "titolare"
+        }
+      ],
+      "home_substitutions": [
+        {
+          "titolare_sv": "Spinazzola",
+          "sostituto": "Olivera",
+          "ruolo": "D",
+          "voto_sostituto": 5.0
+        },
+        {
+          "titolare_sv": "Mangas",
+          "sostituto": "Valle",
+          "ruolo": "D",
+          "voto_sostituto": 10.0
+        }
+      ],
+      "away_substitutions": [
+        {
+          "titolare_sv": "Provedel",
+          "sostituto": "Martinez Jo.",
+          "ruolo": "P",
+          "voto_sostituto": 2.5
+        },
+        {
+          "titolare_sv": "Conceicao",
+          "sostituto": "Cambiaghi",
+          "ruolo": "C",
+          "voto_sostituto": 6.0
+        },
+        {
+          "titolare_sv": "Goncalves P.",
+          "sostituto": "Taylor K.",
+          "ruolo": "C",
+          "voto_sostituto": 5.5
+        }
+      ],
+      "param": "i=3"
+    }
+  ],
+  "standings": [
+    {
+      "team": "ATHLETICO TOLFA",
+      "played": 12,
+      "wins": 6,
+      "draws": 6,
+      "losses": 0,
+      "goals_for": 30,
+      "goals_against": 17,
+      "points": 24,
+      "goal_difference": 13,
+      "last_score": 79.0,
+      "position": 1,
+      "position_iniziale": 1,
+      "position_change": "same",
+      "position_arrow": "—"
+    },
+    {
+      "team": "Athletic Bobbao",
+      "played": 12,
+      "wins": 5,
+      "draws": 4,
+      "losses": 3,
+      "goals_for": 25,
+      "goals_against": 18,
+      "points": 19,
+      "goal_difference": 7,
+      "last_score": 69.0,
+      "position": 2,
+      "position_iniziale": 4,
+      "position_change": "up",
+      "position_arrow": "▲"
+    },
+    {
+      "team": "La Blanquirroja",
+      "played": 12,
+      "wins": 5,
+      "draws": 2,
+      "losses": 5,
+      "goals_for": 24,
+      "goals_against": 26,
+      "points": 17,
+      "goal_difference": -2,
+      "last_score": 58.5,
+      "position": 3,
+      "position_iniziale": 2,
+      "position_change": "down",
+      "position_arrow": "▼"
+    },
+    {
+      "team": "Purple Train",
+      "played": 12,
+      "wins": 4,
+      "draws": 4,
+      "losses": 4,
+      "goals_for": 24,
+      "goals_against": 21,
+      "points": 16,
+      "goal_difference": 3,
+      "last_score": 60.0,
+      "position": 4,
+      "position_iniziale": 3,
+      "position_change": "down",
+      "position_arrow": "▼"
+    },
+    {
+      "team": "PRO SECCO",
+      "played": 12,
+      "wins": 4,
+      "draws": 4,
+      "losses": 4,
+      "goals_for": 16,
+      "goals_against": 15,
+      "points": 16,
+      "goal_difference": 1,
+      "last_score": 59.0,
+      "position": 5,
+      "position_iniziale": 5,
+      "position_change": "same",
+      "position_arrow": "—"
+    },
+    {
+      "team": "Internacional Te Porto A Negre",
+      "played": 12,
+      "wins": 4,
+      "draws": 3,
+      "losses": 5,
+      "goals_for": 15,
+      "goals_against": 25,
+      "points": 15,
+      "goal_difference": -10,
+      "last_score": 54.0,
+      "position": 6,
+      "position_iniziale": 6,
+      "position_change": "same",
+      "position_arrow": "—"
+    },
+    {
+      "team": "Pescaramanziacalcio",
+      "played": 12,
+      "wins": 4,
+      "draws": 2,
+      "losses": 6,
+      "goals_for": 19,
+      "goals_against": 22,
+      "points": 14,
+      "goal_difference": -3,
+      "last_score": 81.0,
+      "position": 7,
+      "position_iniziale": 7,
+      "position_change": "same",
+      "position_arrow": "—"
+    },
+    {
+      "team": "Atletico mica tanto",
+      "played": 12,
+      "wins": 1,
+      "draws": 5,
+      "losses": 6,
+      "goals_for": 15,
+      "goals_against": 24,
+      "points": 8,
+      "goal_difference": -9,
+      "last_score": 64.5,
+      "position": 8,
+      "position_iniziale": 8,
+      "position_change": "same",
+      "position_arrow": "—"
+    }
+  ],
+  "warning": null
+}

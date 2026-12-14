@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>Fantasfollati Live</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div><p class="eyebrow">FANTACALCIO · LIVE</p><h1>Fantasfollati</h1><p class="sub">Risultati e classifica della lega</p></div>
+    <div class="update"><span class="pulse"></span><span id="status">Caricamento…</span><small id="updated">Ultimo aggiornamento —</small></div>
+  </header>
+  <main>
+    <section><div class="section-title"><div><p class="eyebrow">GIORNATA</p><h2>Risultati live</h2></div></div><div id="matches" class="matches"><div class="empty">In attesa del primo aggiornamento valido.</div></div></section>
+    <section><div class="section-title"><div><p class="eyebrow">CLASSIFICA</p><h2>La lega</h2></div></div><div class="table-wrap"><table><thead><tr><th>#</th><th>Δ</th><th>Squadra</th><th>Pt</th><th>G</th><th>V</th><th>N</th><th>P</th><th>GF</th><th>GS</th><th>DR</th></tr></thead><tbody id="standings"><tr><td colspan="11" class="empty">Classifica non ancora disponibile.</td></tr></tbody></table></div></section>
+    <footer><span>Fantasfollati Live</span><span id="error" role="status"></span></footer>
+  </main>
+  <script src="app.js" defer></script>
+</body></html>
