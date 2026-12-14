@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T19:16:44.245109+00:00",
+  "updated_at": "2026-12-14T19:32:53.829769+00:00",
   "source": "selenium_firefox_human_pipeline_unito",
   "standings_source": "base_piattaforma + punti_live",
   "pages_extracted": [
@@ -17,7 +17,7 @@
       "status_label": "In corso",
       "home": "PRO SECCO",
       "away": "Athletic Bobbao",
-      "home_score": 64.0,
+      "home_score": 65.5,
       "away_score": 70.0,
       "match_minute": null,
       "home_coach": "ALESSIOCAP08",
@@ -82,8 +82,8 @@
         {
           "nome": "Rowe",
           "ruolo": "C",
-          "voto": 6.0,
-          "voto_base": 6.0,
+          "voto": 7.5,
+          "voto_base": 6.5,
           "tipo": "titolare"
         },
         {
@@ -213,8 +213,8 @@
       "status_label": "In corso",
       "home": "Atletico mica tanto",
       "away": "Internacional Te Porto A Negre",
-      "home_score": 66.0,
-      "away_score": 64.5,
+      "home_score": 66.5,
+      "away_score": 65.0,
       "match_minute": null,
       "home_coach": "Jacopo",
       "home_formation": "",
@@ -265,8 +265,8 @@
         {
           "nome": "Zalewski",
           "ruolo": "C",
-          "voto": 6.5,
-          "voto_base": 6.5,
+          "voto": 7.0,
+          "voto_base": 7.0,
           "tipo": "sostituto_sv",
           "sostituisce": "Mora"
         },
@@ -381,8 +381,8 @@
         {
           "nome": "Krstovic",
           "ruolo": "A",
-          "voto": 10.0,
-          "voto_base": 7.0,
+          "voto": 10.5,
+          "voto_base": 7.5,
           "tipo": "titolare"
         }
       ],
@@ -403,7 +403,7 @@
           "titolare_sv": "Mora",
           "sostituto": "Zalewski",
           "ruolo": "C",
-          "voto_sostituto": 6.5
+          "voto_sostituto": 7.0
         }
       ],
       "away_substitutions": [
@@ -912,7 +912,7 @@
       "goals_against": 15,
       "points": 16,
       "goal_difference": 1,
-      "last_score": 64.0,
+      "last_score": 65.5,
       "position": 5,
       "position_iniziale": 5,
       "position_change": "same",
@@ -944,7 +944,7 @@
       "goals_against": 26,
       "points": 14,
       "goal_difference": -11,
-      "last_score": 64.5,
+      "last_score": 65.0,
       "position": 7,
       "position_iniziale": 6,
       "position_change": "down",
@@ -960,7 +960,7 @@
       "goals_against": 24,
       "points": 10,
       "goal_difference": -8,
-      "last_score": 66.0,
+      "last_score": 66.5,
       "position": 8,
       "position_iniziale": 8,
       "position_change": "same",
