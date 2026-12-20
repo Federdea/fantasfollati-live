@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T20:01:21.242141+00:00",
+  "updated_at": "2026-12-20T20:16:26.187355+00:00",
   "source": "selenium_firefox_human_pipeline_unito",
   "standings_source": "base_piattaforma + punti_live",
   "pages_extracted": [
@@ -574,7 +574,7 @@
       "home": "La Blanquirroja",
       "away": "Atletico mica tanto",
       "home_score": 76.0,
-      "away_score": 75.5,
+      "away_score": 76.0,
       "match_minute": null,
       "home_coach": "jdiegoba25",
       "home_formation": "",
@@ -731,8 +731,8 @@
         {
           "nome": "Lang",
           "ruolo": "A",
-          "voto": 6.0,
-          "voto_base": 6.0,
+          "voto": 6.5,
+          "voto_base": 6.5,
           "tipo": "titolare"
         },
         {
@@ -878,7 +878,7 @@
       "goals_against": 27,
       "points": 9,
       "goal_difference": -9,
-      "last_score": 75.5,
+      "last_score": 76.0,
       "position": 8,
       "position_iniziale": 8,
       "position_change": "same",
