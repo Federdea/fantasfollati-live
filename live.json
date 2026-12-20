@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T21:16:25.170331+00:00",
+  "updated_at": "2026-12-20T21:46:27.872106+00:00",
   "source": "selenium_firefox_human_pipeline_unito",
   "standings_source": "base_piattaforma + punti_live",
   "pages_extracted": [
@@ -18,7 +18,7 @@
       "home": "Purple Train",
       "away": "PRO SECCO",
       "home_score": 90.5,
-      "away_score": 67.0,
+      "away_score": 67.5,
       "match_minute": null,
       "home_coach": "Lorenzo Magi",
       "home_formation": "",
@@ -154,8 +154,8 @@
         {
           "nome": "Rowe",
           "ruolo": "C",
-          "voto": 6.0,
-          "voto_base": 6.0,
+          "voto": 6.5,
+          "voto_base": 6.5,
           "tipo": "titolare"
         },
         {
@@ -798,7 +798,7 @@
       "goals_against": 20,
       "points": 19,
       "goal_difference": -1,
-      "last_score": 67.0,
+      "last_score": 67.5,
       "position": 3,
       "position_iniziale": 2,
       "position_change": "down",
