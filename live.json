@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T19:46:35.447769+00:00",
+  "updated_at": "2026-12-20T20:01:21.242141+00:00",
   "source": "selenium_firefox_human_pipeline_unito",
   "standings_source": "base_piattaforma + punti_live",
   "pages_extracted": [
@@ -17,16 +17,16 @@
       "status_label": "In corso",
       "home": "Purple Train",
       "away": "PRO SECCO",
-      "home_score": 82.5,
-      "away_score": 50.5,
+      "home_score": 91.5,
+      "away_score": 57.0,
       "match_minute": null,
       "home_coach": "Lorenzo Magi",
       "home_formation": "",
       "away_coach": "ALESSIOCAP08",
       "away_formation": "",
-      "home_goals_converted": 4,
+      "home_goals_converted": 6,
       "away_goals_converted": 0,
-      "home_goals": 4,
+      "home_goals": 6,
       "away_goals": 0,
       "home_players": [
         {
@@ -58,11 +58,12 @@
           "tipo": "titolare"
         },
         {
-          "nome": "Kaiki",
+          "nome": "Marin R.",
           "ruolo": "D",
-          "voto": 0,
-          "voto_base": null,
-          "tipo": "sv_senza_sostituto"
+          "voto": 6.0,
+          "voto_base": 6.0,
+          "tipo": "sostituto_sv",
+          "sostituisce": "Kaiki"
         },
         {
           "nome": "Conceicao",
@@ -146,9 +147,9 @@
         {
           "nome": "McTominay",
           "ruolo": "C",
-          "voto": 0,
-          "voto_base": null,
-          "tipo": "sv_senza_sostituto"
+          "voto": 6.5,
+          "voto_base": 6.5,
+          "tipo": "titolare"
         },
         {
           "nome": "Rowe",
@@ -186,7 +187,14 @@
           "tipo": "titolare"
         }
       ],
-      "home_substitutions": [],
+      "home_substitutions": [
+        {
+          "titolare_sv": "Kaiki",
+          "sostituto": "Marin R.",
+          "ruolo": "D",
+          "voto_sostituto": 6.0
+        }
+      ],
       "away_substitutions": [],
       "param": "i=0"
     },
@@ -377,17 +385,17 @@
       "status_label": "In corso",
       "home": "Internacional Te Porto A Negre",
       "away": "Pescaramanziacalcio",
-      "home_score": 57.0,
-      "away_score": 74.5,
+      "home_score": 61.0,
+      "away_score": 71.0,
       "match_minute": null,
       "home_coach": "ComproBare",
       "home_formation": "",
       "away_coach": "Alessio",
       "away_formation": "",
       "home_goals_converted": 0,
-      "away_goals_converted": 2,
+      "away_goals_converted": 1,
       "home_goals": 0,
-      "away_goals": 2,
+      "away_goals": 1,
       "home_players": [
         {
           "nome": "Mandas",
@@ -455,8 +463,8 @@
         {
           "nome": "Hojlund",
           "ruolo": "A",
-          "voto": 6.0,
-          "voto_base": 6.0,
+          "voto": 10.0,
+          "voto_base": 7.0,
           "tipo": "titolare"
         },
         {
@@ -471,8 +479,8 @@
         {
           "nome": "Sportiello",
           "ruolo": "P",
-          "voto": 7.0,
-          "voto_base": 6.0,
+          "voto": 4.5,
+          "voto_base": 5.5,
           "tipo": "titolare"
         },
         {
@@ -770,11 +778,11 @@
       "wins": 5,
       "draws": 4,
       "losses": 4,
-      "goals_for": 29,
+      "goals_for": 31,
       "goals_against": 21,
       "points": 19,
-      "goal_difference": 8,
-      "last_score": 82.5,
+      "goal_difference": 10,
+      "last_score": 91.5,
       "position": 2,
       "position_iniziale": 5,
       "position_change": "up",
@@ -787,10 +795,10 @@
       "draws": 4,
       "losses": 4,
       "goals_for": 18,
-      "goals_against": 19,
+      "goals_against": 21,
       "points": 19,
-      "goal_difference": -1,
-      "last_score": 50.5,
+      "goal_difference": -3,
+      "last_score": 57.0,
       "position": 3,
       "position_iniziale": 2,
       "position_change": "down",
@@ -818,11 +826,11 @@
       "wins": 5,
       "draws": 2,
       "losses": 6,
-      "goals_for": 21,
+      "goals_for": 20,
       "goals_against": 23,
       "points": 17,
-      "goal_difference": -2,
-      "last_score": 74.5,
+      "goal_difference": -3,
+      "last_score": 71.0,
       "position": 5,
       "position_iniziale": 7,
       "position_change": "up",
@@ -851,10 +859,10 @@
       "draws": 3,
       "losses": 6,
       "goals_for": 16,
-      "goals_against": 28,
+      "goals_against": 27,
       "points": 15,
-      "goal_difference": -12,
-      "last_score": 57.0,
+      "goal_difference": -11,
+      "last_score": 61.0,
       "position": 7,
       "position_iniziale": 6,
       "position_change": "down",
