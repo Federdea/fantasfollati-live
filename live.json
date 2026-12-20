@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T19:13:52.293168+00:00",
+  "updated_at": "2026-12-20T19:46:35.447769+00:00",
   "source": "selenium_firefox_human_pipeline_unito",
   "standings_source": "base_piattaforma + punti_live",
   "pages_extracted": [
@@ -198,16 +198,16 @@
       "home": "Athletic Bobbao",
       "away": "ATHLETICO TOLFA",
       "home_score": 69.5,
-      "away_score": 70.5,
+      "away_score": 74.5,
       "match_minute": null,
       "home_coach": "Federico De Angelis",
       "home_formation": "",
       "away_coach": "francesco",
       "away_formation": "",
       "home_goals_converted": 1,
-      "away_goals_converted": 1,
+      "away_goals_converted": 2,
       "home_goals": 1,
-      "away_goals": 1,
+      "away_goals": 2,
       "home_players": [
         {
           "nome": "Skorupski",
@@ -289,12 +289,11 @@
       ],
       "away_players": [
         {
-          "nome": "De Gea",
+          "nome": "Milinkovic-Savic V.",
           "ruolo": "P",
-          "voto": 3.0,
+          "voto": 7.0,
           "voto_base": 6.0,
-          "tipo": "sostituto_sv",
-          "sostituisce": "Milinkovic-Savic V."
+          "tipo": "titolare"
         },
         {
           "nome": "Bracaglia",
@@ -368,14 +367,7 @@
         }
       ],
       "home_substitutions": [],
-      "away_substitutions": [
-        {
-          "titolare_sv": "Milinkovic-Savic V.",
-          "sostituto": "De Gea",
-          "ruolo": "P",
-          "voto_sostituto": 3.0
-        }
-      ],
+      "away_substitutions": [],
       "param": "i=1"
     },
     {
@@ -385,17 +377,17 @@
       "status_label": "In corso",
       "home": "Internacional Te Porto A Negre",
       "away": "Pescaramanziacalcio",
-      "home_score": 55.5,
-      "away_score": 65.5,
+      "home_score": 57.0,
+      "away_score": 74.5,
       "match_minute": null,
       "home_coach": "ComproBare",
       "home_formation": "",
       "away_coach": "Alessio",
       "away_formation": "",
       "home_goals_converted": 0,
-      "away_goals_converted": 0,
+      "away_goals_converted": 2,
       "home_goals": 0,
-      "away_goals": 0,
+      "away_goals": 2,
       "home_players": [
         {
           "nome": "Mandas",
@@ -419,12 +411,11 @@
           "tipo": "titolare"
         },
         {
-          "nome": "Gila",
+          "nome": "Bellanova",
           "ruolo": "D",
           "voto": 6.0,
           "voto_base": 6.0,
-          "tipo": "sostituto_sv",
-          "sostituisce": "Bellanova"
+          "tipo": "titolare"
         },
         {
           "nome": "Modric",
@@ -455,20 +446,18 @@
           "tipo": "titolare"
         },
         {
-          "nome": "Diao",
+          "nome": "Krstovic",
           "ruolo": "A",
-          "voto": 5.5,
-          "voto_base": 5.5,
-          "tipo": "sostituto_sv",
-          "sostituisce": "Krstovic"
+          "voto": 6.0,
+          "voto_base": 6.0,
+          "tipo": "titolare"
         },
         {
-          "nome": "Maldini",
+          "nome": "Hojlund",
           "ruolo": "A",
-          "voto": 5.0,
-          "voto_base": 5.0,
-          "tipo": "sostituto_sv",
-          "sostituisce": "Hojlund"
+          "voto": 6.0,
+          "voto_base": 6.0,
+          "tipo": "titolare"
         },
         {
           "nome": "Ghedjemis",
@@ -480,12 +469,11 @@
       ],
       "away_players": [
         {
-          "nome": "Muric",
+          "nome": "Sportiello",
           "ruolo": "P",
-          "voto": 5.0,
+          "voto": 7.0,
           "voto_base": 6.0,
-          "tipo": "sostituto_sv",
-          "sostituisce": "Sportiello"
+          "tipo": "titolare"
         },
         {
           "nome": "Valle",
@@ -495,11 +483,12 @@
           "tipo": "titolare"
         },
         {
-          "nome": "Spinazzola",
+          "nome": "Olivera",
           "ruolo": "D",
-          "voto": 0,
-          "voto_base": null,
-          "tipo": "sv_senza_sostituto"
+          "voto": 6.0,
+          "voto_base": 6.0,
+          "tipo": "sostituto_sv",
+          "sostituisce": "Spinazzola"
         },
         {
           "nome": "Mangas",
@@ -558,32 +547,13 @@
           "tipo": "titolare"
         }
       ],
-      "home_substitutions": [
-        {
-          "titolare_sv": "Bellanova",
-          "sostituto": "Gila",
-          "ruolo": "D",
-          "voto_sostituto": 6.0
-        },
-        {
-          "titolare_sv": "Krstovic",
-          "sostituto": "Diao",
-          "ruolo": "A",
-          "voto_sostituto": 5.5
-        },
-        {
-          "titolare_sv": "Hojlund",
-          "sostituto": "Maldini",
-          "ruolo": "A",
-          "voto_sostituto": 5.0
-        }
-      ],
+      "home_substitutions": [],
       "away_substitutions": [
         {
-          "titolare_sv": "Sportiello",
-          "sostituto": "Muric",
-          "ruolo": "P",
-          "voto_sostituto": 5.0
+          "titolare_sv": "Spinazzola",
+          "sostituto": "Olivera",
+          "ruolo": "D",
+          "voto_sostituto": 6.0
         }
       ],
       "param": "i=2"
@@ -596,16 +566,16 @@
       "home": "La Blanquirroja",
       "away": "Atletico mica tanto",
       "home_score": 76.0,
-      "away_score": 63.5,
+      "away_score": 75.5,
       "match_minute": null,
       "home_coach": "jdiegoba25",
       "home_formation": "",
       "away_coach": "Jacopo",
       "away_formation": "",
       "home_goals_converted": 2,
-      "away_goals_converted": 0,
+      "away_goals_converted": 2,
       "home_goals": 2,
-      "away_goals": 0,
+      "away_goals": 2,
       "home_players": [
         {
           "nome": "Svilar",
@@ -743,18 +713,19 @@
           "tipo": "titolare"
         },
         {
-          "nome": "Baturina",
+          "nome": "Zalewski",
           "ruolo": "C",
-          "voto": 0,
-          "voto_base": null,
-          "tipo": "sv_senza_sostituto"
+          "voto": 6.0,
+          "voto_base": 6.0,
+          "tipo": "sostituto_sv",
+          "sostituisce": "Baturina"
         },
         {
           "nome": "Lang",
           "ruolo": "A",
-          "voto": 0,
-          "voto_base": null,
-          "tipo": "sv_senza_sostituto"
+          "voto": 6.0,
+          "voto_base": 6.0,
+          "tipo": "titolare"
         },
         {
           "nome": "Kolo Muani",
@@ -765,7 +736,14 @@
         }
       ],
       "home_substitutions": [],
-      "away_substitutions": [],
+      "away_substitutions": [
+        {
+          "titolare_sv": "Baturina",
+          "sostituto": "Zalewski",
+          "ruolo": "C",
+          "voto_sostituto": 6.0
+        }
+      ],
       "param": "i=3"
     }
   ],
@@ -773,34 +751,18 @@
     {
       "team": "ATHLETICO TOLFA",
       "played": 13,
-      "wins": 6,
-      "draws": 7,
+      "wins": 7,
+      "draws": 6,
       "losses": 0,
-      "goals_for": 30,
+      "goals_for": 31,
       "goals_against": 19,
-      "points": 25,
-      "goal_difference": 11,
-      "last_score": 70.5,
+      "points": 27,
+      "goal_difference": 12,
+      "last_score": 74.5,
       "position": 1,
       "position_iniziale": 1,
       "position_change": "same",
       "position_arrow": "—"
-    },
-    {
-      "team": "La Blanquirroja",
-      "played": 13,
-      "wins": 6,
-      "draws": 2,
-      "losses": 5,
-      "goals_for": 27,
-      "goals_against": 25,
-      "points": 20,
-      "goal_difference": 2,
-      "last_score": 76.0,
-      "position": 2,
-      "position_iniziale": 3,
-      "position_change": "up",
-      "position_arrow": "▲"
     },
     {
       "team": "Purple Train",
@@ -813,7 +775,7 @@
       "points": 19,
       "goal_difference": 8,
       "last_score": 82.5,
-      "position": 3,
+      "position": 2,
       "position_iniziale": 5,
       "position_change": "up",
       "position_arrow": "▲"
@@ -829,23 +791,55 @@
       "points": 19,
       "goal_difference": -1,
       "last_score": 50.5,
-      "position": 4,
+      "position": 3,
       "position_iniziale": 2,
       "position_change": "down",
       "position_arrow": "▼"
     },
     {
+      "team": "La Blanquirroja",
+      "played": 13,
+      "wins": 5,
+      "draws": 3,
+      "losses": 5,
+      "goals_for": 27,
+      "goals_against": 27,
+      "points": 18,
+      "goal_difference": 0,
+      "last_score": 76.0,
+      "position": 4,
+      "position_iniziale": 3,
+      "position_change": "down",
+      "position_arrow": "▼"
+    },
+    {
+      "team": "Pescaramanziacalcio",
+      "played": 13,
+      "wins": 5,
+      "draws": 2,
+      "losses": 6,
+      "goals_for": 21,
+      "goals_against": 23,
+      "points": 17,
+      "goal_difference": -2,
+      "last_score": 74.5,
+      "position": 5,
+      "position_iniziale": 7,
+      "position_change": "up",
+      "position_arrow": "▲"
+    },
+    {
       "team": "Athletic Bobbao",
       "played": 13,
       "wins": 4,
-      "draws": 5,
-      "losses": 4,
+      "draws": 4,
+      "losses": 5,
       "goals_for": 26,
-      "goals_against": 21,
-      "points": 17,
-      "goal_difference": 5,
+      "goals_against": 22,
+      "points": 16,
+      "goal_difference": 4,
       "last_score": 69.5,
-      "position": 5,
+      "position": 6,
       "position_iniziale": 4,
       "position_change": "down",
       "position_arrow": "▼"
@@ -854,45 +848,29 @@
       "team": "Internacional Te Porto A Negre",
       "played": 13,
       "wins": 4,
-      "draws": 4,
-      "losses": 5,
-      "goals_for": 16,
-      "goals_against": 26,
-      "points": 16,
-      "goal_difference": -10,
-      "last_score": 55.5,
-      "position": 6,
-      "position_iniziale": 6,
-      "position_change": "same",
-      "position_arrow": "—"
-    },
-    {
-      "team": "Pescaramanziacalcio",
-      "played": 13,
-      "wins": 4,
       "draws": 3,
       "losses": 6,
-      "goals_for": 19,
-      "goals_against": 23,
+      "goals_for": 16,
+      "goals_against": 28,
       "points": 15,
-      "goal_difference": -4,
-      "last_score": 65.5,
+      "goal_difference": -12,
+      "last_score": 57.0,
       "position": 7,
-      "position_iniziale": 7,
-      "position_change": "same",
-      "position_arrow": "—"
+      "position_iniziale": 6,
+      "position_change": "down",
+      "position_arrow": "▼"
     },
     {
       "team": "Atletico mica tanto",
       "played": 13,
       "wins": 1,
-      "draws": 5,
-      "losses": 7,
-      "goals_for": 16,
+      "draws": 6,
+      "losses": 6,
+      "goals_for": 18,
       "goals_against": 27,
-      "points": 8,
-      "goal_difference": -11,
-      "last_score": 63.5,
+      "points": 9,
+      "goal_difference": -9,
+      "last_score": 75.5,
       "position": 8,
       "position_iniziale": 8,
       "position_change": "same",
